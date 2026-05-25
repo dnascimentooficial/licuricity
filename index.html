@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Licuri City — Modelo de Organização Urbana</title>
+  <meta name="description" content="LICURI CITY transforma pessoas, fluxos, decisões e convivência em um sistema integrado de desenvolvimento urbano." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- ======== HEADER ======== -->
+  <header id="header">
+    <div class="header-inner">
+      <a href="#inicio" class="header-logo">
+        <img src="assets/logos/licuri-horizontal.svg" alt="Licuri City" height="50" />
+      </a>
+
+      <nav class="nav-desktop">
+        <a href="#inicio" class="nav-link">Início</a>
+        <a href="#conceito" class="nav-link">Conceito</a>
+        <a href="#dimensoes" class="nav-link">Dimensões</a>
+        <a href="#aplicacoes" class="nav-link">Aplicações</a>
+        <a href="#artigos" class="nav-link">Artigos</a>
+        <a href="#parceiros" class="nav-link">Parceiros</a>
+        <a href="#contato" class="nav-link">Contato</a>
+      </nav>
+
+      <a href="#contato" class="btn-primary btn-sm">Conhecer o modelo</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="nav-mobile" id="navMobile">
+      <a href="#inicio" class="nav-link">Início</a>
+      <a href="#conceito" class="nav-link">Conceito</a>
+      <a href="#dimensoes" class="nav-link">Dimensões</a>
+      <a href="#aplicacoes" class="nav-link">Aplicações</a>
+      <a href="#artigos" class="nav-link">Artigos</a>
+      <a href="#parceiros" class="nav-link">Parceiros</a>
+      <a href="#contato" class="nav-link">Contato</a>
+      <a href="#contato" class="btn-primary" style="text-align:center;margin-top:8px">Conhecer o modelo</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ======== HERO ======== -->
+    <section class="hero" id="inicio">
+      <div class="hero-inner">
+        <div class="hero-left reveal">
+          <div class="hero-eyebrow">
+            <span class="eyebrow-dot"></span>
+            Modelo de Organização Urbana
+          </div>
+          <h1>Cidade não precisa de mais solução. Precisa de <em>organização.</em></h1>
+          <p class="hero-sub">
+            LICURI CITY transforma pessoas, fluxos, decisões e convivência em um sistema integrado de desenvolvimento urbano.
+          </p>
+          <div class="hero-ctas">
+            <a href="#conceito" class="btn-primary">Entender o modelo</a>
+            <a href="#aplicacoes" class="btn-ghost">
+              Ver aplicações
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal from-right">
+          <!-- Abstract city-as-system SVG -->
+          <svg viewBox="0 0 560 480" xmlns="http://www.w3.org/2000/svg" class="hero-svg" aria-hidden="true">
+            <defs>
+              <pattern id="dotGrid" width="36" height="36" patternUnits="userSpaceOnUse">
+                <circle cx="18" cy="18" r="1" fill="#C8C7C0" opacity="0.45"/>
+              </pattern>
+              <radialGradient id="bgGlow" cx="50%" cy="50%" r="55%">
+                <stop offset="0%" stop-color="white" stop-opacity="0.10"/>
+                <stop offset="100%" stop-color="white" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                <feMerge><feMergeNode in="coloredBlur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+              <clipPath id="hubClip"><circle cx="280" cy="240" r="34"/></clipPath>
+            </defs>
+
+            <!-- Background -->
+            <rect width="560" height="480" fill="url(#dotGrid)" rx="16"/>
+            <rect width="560" height="480" fill="url(#bgGlow)" rx="16"/>
+
+            <!-- Building blocks (corner texture) -->
+            <rect x="30" y="60" width="28" height="18" rx="2" fill="#E8E7E0" opacity="0.6"/>
+            <rect x="30" y="82" width="18" height="28" rx="2" fill="#DDDCD5" opacity="0.6"/>
+            <rect x="66" y="50" width="16" height="36" rx="2" fill="#E8E7E0" opacity="0.6"/>
+            <rect x="490" y="80" width="30" height="20" rx="2" fill="#E8E7E0" opacity="0.6"/>
+            <rect x="496" y="104" width="20" height="30" rx="2" fill="#DDDCD5" opacity="0.6"/>
+            <rect x="460" y="76" width="16" height="40" rx="2" fill="#E8E7E0" opacity="0.6"/>
+            <rect x="40" y="380" width="24" height="16" rx="2" fill="#E8E7E0" opacity="0.6"/>
+            <rect x="44" y="400" width="16" height="24" rx="2" fill="#DDDCD5" opacity="0.6"/>
+            <rect x="488" y="360" width="28" height="18" rx="2" fill="#E8E7E0" opacity="0.6"/>
+            <rect x="494" y="382" width="18" height="26" rx="2" fill="#DDDCD5" opacity="0.6"/>
+            <rect x="240" y="30" width="20" height="14" rx="2" fill="#E8E7E0" opacity="0.4"/>
+            <rect x="296" y="420" width="22" height="16" rx="2" fill="#E8E7E0" opacity="0.4"/>
+
+            <!-- Main connection paths (IDs referenced by animateMotion) -->
+            <path id="p-pessoas" d="M 140 120 Q 220 160 280 240" stroke="#5FC7B7" stroke-width="1.5" fill="none" opacity="0.6" stroke-dasharray="6,4"/>
+            <path id="p-fluxos" d="M 420 100 Q 360 160 280 240" stroke="#DBDF6D" stroke-width="1.5" fill="none" opacity="0.6" stroke-dasharray="6,4"/>
+            <path id="p-decisoes" d="M 460 280 Q 390 265 280 240" stroke="#F8770C" stroke-width="1.5" fill="none" opacity="0.6" stroke-dasharray="6,4"/>
+            <path id="p-convivencia" d="M 340 400 Q 320 330 280 240" stroke="#D92A00" stroke-width="1.5" fill="none" opacity="0.6" stroke-dasharray="6,4"/>
+            <path id="p-integracao" d="M 110 370 Q 180 320 280 240" stroke="#AFC029" stroke-width="1.5" fill="none" opacity="0.6" stroke-dasharray="6,4"/>
+
+            <!-- Cross-connections -->
+            <path d="M 140 120 Q 280 80 420 100" stroke="#DBDF6D" stroke-width="1" fill="none" opacity="0.2" stroke-dasharray="4,6"/>
+            <path d="M 420 100 Q 460 200 460 280" stroke="#F8770C" stroke-width="1" fill="none" opacity="0.2" stroke-dasharray="4,6"/>
+            <path d="M 460 280 Q 410 380 340 400" stroke="#D92A00" stroke-width="1" fill="none" opacity="0.2" stroke-dasharray="4,6"/>
+            <path d="M 340 400 Q 220 420 110 370" stroke="#AFC029" stroke-width="1" fill="none" opacity="0.2" stroke-dasharray="4,6"/>
+            <path d="M 110 370 Q 80 240 140 120" stroke="#5FC7B7" stroke-width="1" fill="none" opacity="0.2" stroke-dasharray="4,6"/>
+
+            <!-- Animated flow dots travelling along each main path -->
+            <circle r="4" fill="#5FC7B7" opacity="0.95">
+              <animateMotion dur="2.2s" repeatCount="indefinite" begin="0s" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1"><mpath href="#p-pessoas"/></animateMotion>
+            </circle>
+            <circle r="4" fill="#DBDF6D" opacity="0.95">
+              <animateMotion dur="2.8s" repeatCount="indefinite" begin="0.5s" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1"><mpath href="#p-fluxos"/></animateMotion>
+            </circle>
+            <circle r="4" fill="#F8770C" opacity="0.95">
+              <animateMotion dur="1.9s" repeatCount="indefinite" begin="0.9s" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1"><mpath href="#p-decisoes"/></animateMotion>
+            </circle>
+            <circle r="4" fill="#D92A00" opacity="0.95">
+              <animateMotion dur="3.1s" repeatCount="indefinite" begin="1.3s" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1"><mpath href="#p-convivencia"/></animateMotion>
+            </circle>
+            <circle r="4" fill="#AFC029" opacity="0.95">
+              <animateMotion dur="2.5s" repeatCount="indefinite" begin="0.6s" calcMode="spline" keyTimes="0;1" keySplines="0.42 0 0.58 1"><mpath href="#p-integracao"/></animateMotion>
+            </circle>
+
+            <!-- Central Hub expanding rings -->
+            <circle cx="280" cy="240" fill="none" stroke="white" stroke-width="1.5">
+              <animate attributeName="r" values="46;82" dur="3s" repeatCount="indefinite" begin="0s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+              <animate attributeName="opacity" values="0.45;0" dur="3s" repeatCount="indefinite" begin="0s"/>
+            </circle>
+            <circle cx="280" cy="240" fill="none" stroke="white" stroke-width="1">
+              <animate attributeName="r" values="46;82" dur="3s" repeatCount="indefinite" begin="1.5s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+              <animate attributeName="opacity" values="0.28;0" dur="3s" repeatCount="indefinite" begin="1.5s"/>
+            </circle>
+
+            <!-- Central Hub -->
+            <circle cx="280" cy="240" r="44" fill="white" opacity="0.12"/>
+            <circle cx="280" cy="240" r="34" fill="white" class="hub-circle"/>
+            <image href="assets/logos/licuri-icon.svg" x="246" y="206" width="68" height="68" clip-path="url(#hubClip)"/>
+
+            <!-- Node: Pessoas (Turquoise) -->
+            <g class="node-pessoas">
+              <circle cx="140" cy="120" r="30" fill="none" stroke="#5FC7B7" stroke-width="1.5">
+                <animate attributeName="r" values="32;62" dur="2.6s" repeatCount="indefinite" begin="0.2s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+                <animate attributeName="opacity" values="0.5;0" dur="2.6s" repeatCount="indefinite" begin="0.2s"/>
+              </circle>
+              <circle cx="140" cy="120" r="44" fill="#5FC7B7" opacity="0.12"/>
+              <circle cx="140" cy="120" r="30" fill="#5FC7B7" filter="url(#glow)"/>
+              <circle cx="140" cy="120" r="26" fill="white" opacity="0.15"/>
+              <circle cx="140" cy="113" r="6" fill="white"/>
+              <path d="M 127 133 Q 127 123 140 123 Q 153 123 153 133" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"/>
+              <text x="140" y="163" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="white" opacity="0.8">Pessoas</text>
+            </g>
+
+            <!-- Node: Fluxos (Olive) -->
+            <g class="node-fluxos">
+              <circle cx="420" cy="100" r="30" fill="none" stroke="#AFC029" stroke-width="1.5">
+                <animate attributeName="r" values="32;62" dur="3.2s" repeatCount="indefinite" begin="0.8s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+                <animate attributeName="opacity" values="0.5;0" dur="3.2s" repeatCount="indefinite" begin="0.8s"/>
+              </circle>
+              <circle cx="420" cy="100" r="44" fill="#AFC029" opacity="0.12"/>
+              <circle cx="420" cy="100" r="30" fill="#AFC029" filter="url(#glow)"/>
+              <circle cx="420" cy="100" r="26" fill="white" opacity="0.15"/>
+              <path d="M 406 100 L 434 100" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <path d="M 426 94 L 434 100 L 426 106" stroke="white" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M 410 92 L 418 92" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+              <path d="M 410 108 L 418 108" stroke="white" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+              <text x="420" y="143" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="white" opacity="0.8">Fluxos</text>
+            </g>
+
+            <!-- Node: Decisões (Orange) -->
+            <g class="node-decisoes">
+              <circle cx="460" cy="280" r="30" fill="none" stroke="#F8770C" stroke-width="1.5">
+                <animate attributeName="r" values="32;62" dur="2.9s" repeatCount="indefinite" begin="1.4s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+                <animate attributeName="opacity" values="0.5;0" dur="2.9s" repeatCount="indefinite" begin="1.4s"/>
+              </circle>
+              <circle cx="460" cy="280" r="44" fill="#F8770C" opacity="0.12"/>
+              <circle cx="460" cy="280" r="30" fill="#F8770C" filter="url(#glow)"/>
+              <circle cx="460" cy="280" r="26" fill="white" opacity="0.15"/>
+              <path d="M 460 267 L 460 293" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <path d="M 450 272 L 470 272" stroke="white" stroke-width="2" stroke-linecap="round"/>
+              <path d="M 447 268 Q 443 276 447 280" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <path d="M 473 268 Q 477 276 473 280" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <text x="460" y="323" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="white" opacity="0.8">Decisões</text>
+            </g>
+
+            <!-- Node: Convivência (Red) -->
+            <g class="node-convivencia">
+              <circle cx="340" cy="400" r="30" fill="none" stroke="#D92A00" stroke-width="1.5">
+                <animate attributeName="r" values="32;62" dur="3.5s" repeatCount="indefinite" begin="0.5s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+                <animate attributeName="opacity" values="0.5;0" dur="3.5s" repeatCount="indefinite" begin="0.5s"/>
+              </circle>
+              <circle cx="340" cy="400" r="44" fill="#D92A00" opacity="0.12"/>
+              <circle cx="340" cy="400" r="30" fill="#D92A00" filter="url(#glow)"/>
+              <circle cx="340" cy="400" r="26" fill="white" opacity="0.15"/>
+              <circle cx="332" cy="393" r="5" fill="white" opacity="0.9"/>
+              <circle cx="348" cy="393" r="5" fill="white" opacity="0.9"/>
+              <path d="M 322 410 Q 322 404 332 404 Q 340 404 340 410" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <path d="M 340 410 Q 340 404 348 404 Q 358 404 358 410" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+              <text x="340" y="443" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="white" opacity="0.8">Convivência</text>
+            </g>
+
+            <!-- Node: Integração (Olive) -->
+            <g class="node-integracao">
+              <circle cx="110" cy="370" r="30" fill="none" stroke="#AFC029" stroke-width="1.5">
+                <animate attributeName="r" values="32;62" dur="3s" repeatCount="indefinite" begin="1.0s" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/>
+                <animate attributeName="opacity" values="0.5;0" dur="3s" repeatCount="indefinite" begin="1.0s"/>
+              </circle>
+              <circle cx="110" cy="370" r="44" fill="#AFC029" opacity="0.12"/>
+              <circle cx="110" cy="370" r="30" fill="#AFC029" filter="url(#glow)"/>
+              <circle cx="110" cy="370" r="26" fill="white" opacity="0.15"/>
+              <circle cx="110" cy="363" r="4" fill="white"/>
+              <circle cx="100" cy="376" r="3.5" fill="white" opacity="0.8"/>
+              <circle cx="120" cy="376" r="3.5" fill="white" opacity="0.8"/>
+              <line x1="110" y1="367" x2="100" y2="373" stroke="white" stroke-width="1.5"/>
+              <line x1="110" y1="367" x2="120" y2="373" stroke="white" stroke-width="1.5"/>
+              <text x="110" y="413" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="white" opacity="0.8">Integração</text>
+            </g>
+
+            <!-- Satellite dots -->
+            <circle cx="200" cy="80" r="6" fill="#5FC7B7" opacity="0.55" class="sat-1"/>
+            <circle cx="370" cy="60" r="5" fill="#DBDF6D" opacity="0.55" class="sat-2"/>
+            <circle cx="490" cy="180" r="7" fill="#F8770C" opacity="0.45" class="sat-3"/>
+            <circle cx="430" cy="380" r="5" fill="#D92A00" opacity="0.45" class="sat-4"/>
+            <circle cx="170" cy="440" r="6" fill="#AFC029" opacity="0.45" class="sat-5"/>
+            <circle cx="60" cy="220" r="5" fill="#5FC7B7" opacity="0.40" class="sat-6"/>
+            <circle cx="310" cy="140" r="4" fill="#AFC029" opacity="0.40" class="sat-7"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== BREAK: SISTEMA ======== -->
+    <section class="section-break" id="sistema">
+      <div class="section-inner text-center">
+        <div class="eyebrow eyebrow-light reveal">O diagnóstico</div>
+        <h2 class="reveal d2">Toda cidade tem projeto.<br><em class="em-light">Poucas têm sistema.</em></h2>
+        <p class="section-sub reveal d3">
+          A maioria das cidades resolve pedaços. Mobilidade de um lado, gestão de outro, pessoas esquecidas no meio. LICURI CITY nasce para organizar essas dimensões em uma lógica integrada.
+        </p>
+      </div>
+    </section>
+
+    <!-- ======== POSICIONAMENTO ======== -->
+    <section class="section section-light" id="conceito">
+      <div class="section-inner">
+        <div class="positioning-grid">
+          <div class="positioning-text">
+            <div class="eyebrow reveal">O que é</div>
+            <h2 class="reveal d2">LICURI CITY é um <em>modelo de organização</em> urbana.</h2>
+            <p class="body-text reveal d3">
+              Mais do que uma marca visual, LICURI CITY estrutura uma forma de pensar, comunicar e articular desenvolvimento urbano.
+            </p>
+            <p class="body-text reveal d4">
+              Um sistema para conectar território, gestão, pessoas e decisões — transformando fragmentação em coerência e intenção em direção.
+            </p>
+            <a href="#dimensoes" class="btn-outline reveal d5">Ver as 5 dimensões</a>
+          </div>
+          <div class="positioning-visual reveal from-right">
+            <div class="visual-card">
+              <div class="visual-card-tag">Não é</div>
+              <ul class="visual-list visual-list-no">
+                <li>Mais uma plataforma digital</li>
+                <li>Solução isolada de gestão</li>
+                <li>Projeto de comunicação</li>
+                <li>Tecnologia pela tecnologia</li>
+              </ul>
+            </div>
+            <div class="visual-card visual-card-yes">
+              <div class="visual-card-tag">É</div>
+              <ul class="visual-list visual-list-yes">
+                <li>Sistema integrado de organização</li>
+                <li>Modelo de articulação urbana</li>
+                <li>Estrutura de pensamento territorial</li>
+                <li>Linguagem comum entre atores</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== 5 DIMENSÕES ======== -->
+    <section class="section" id="dimensoes">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <div class="eyebrow reveal" style="justify-content:center">As dimensões</div>
+          <h2 class="reveal d2">Cinco dimensões.<br><em>Um sistema vivo.</em></h2>
+          <p class="section-sub reveal d3">Cada dimensão representa uma camada essencial da organização urbana. Juntas, formam o modelo LICURI CITY.</p>
+        </div>
+
+        <div class="dimensions-grid">
+          <!-- 1. Pessoas -->
+          <div class="dim-card reveal d1" style="--dim-color: #5FC7B7; --dim-color-dim: rgba(95,199,183,0.1)">
+            <div class="dim-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="18" r="7" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M 8 40 Q 8 28 24 28 Q 40 28 40 40" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="dim-num">01</div>
+            <h3>Pessoas</h3>
+            <p>A cidade começa nas pessoas. Diversidade humana, identidade local e centralidade do cidadão como ponto de partida para qualquer decisão urbana.</p>
+          </div>
+
+          <!-- 2. Fluxos -->
+          <div class="dim-card reveal d2" style="--dim-color: #AFC029; --dim-color-dim: rgba(175,192,41,0.1)">
+            <div class="dim-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 8 24 L 40 24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M 30 14 L 40 24 L 30 34" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M 12 16 L 20 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+                <path d="M 12 32 L 20 32" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+              </svg>
+            </div>
+            <div class="dim-num">02</div>
+            <h3>Fluxos</h3>
+            <p>Mobilidade, informação e serviços precisam circular com sentido. Fluxos são as artérias do sistema urbano — quando bloqueados, a cidade para.</p>
+          </div>
+
+          <!-- 3. Decisões -->
+          <div class="dim-card reveal d3" style="--dim-color: #F8770C; --dim-color-dim: rgba(248,119,12,0.1)">
+            <div class="dim-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M 24 10 L 24 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M 14 18 L 34 18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M 10 14 Q 6 22 10 26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <path d="M 38 14 Q 42 22 38 26" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+                <circle cx="24" cy="38" r="3" fill="currentColor"/>
+              </svg>
+            </div>
+            <div class="dim-num">03</div>
+            <h3>Decisões</h3>
+            <p>Governança transforma intenção em direção. Decisões claras, com base em dados e contexto real, são o que separa planejamento de burocracia.</p>
+          </div>
+
+          <!-- 4. Convivência -->
+          <div class="dim-card reveal d4" style="--dim-color: #D92A00; --dim-color-dim: rgba(217,42,0,0.1)">
+            <div class="dim-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="18" cy="18" r="6" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="32" cy="18" r="6" stroke="currentColor" stroke-width="2.5"/>
+                <path d="M 6 38 Q 6 28 18 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M 32 28 Q 44 28 44 38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M 18 28 Q 25 32 32 28" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div class="dim-num">04</div>
+            <h3>Convivência</h3>
+            <p>O espaço urbano ganha valor quando permite coexistência. Convivência é a dimensão que humaniza o sistema — onde território vira comunidade.</p>
+          </div>
+
+          <!-- 5. Integração -->
+          <div class="dim-card reveal d5" style="--dim-color: #5FC7B7; --dim-color-dim: rgba(95,199,183,0.1)">
+            <div class="dim-icon">
+              <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="24" cy="24" r="5" stroke="currentColor" stroke-width="2.5"/>
+                <circle cx="10" cy="14" r="4" stroke="currentColor" stroke-width="2"/>
+                <circle cx="38" cy="14" r="4" stroke="currentColor" stroke-width="2"/>
+                <circle cx="10" cy="36" r="4" stroke="currentColor" stroke-width="2"/>
+                <circle cx="38" cy="36" r="4" stroke="currentColor" stroke-width="2"/>
+                <line x1="13.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="34.5" y1="16.5" x2="27" y2="21" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="13.5" y1="33.5" x2="21" y2="27" stroke="currentColor" stroke-width="1.5"/>
+                <line x1="34.5" y1="33.5" x2="27" y2="27" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+            </div>
+            <div class="dim-num">05</div>
+            <h3>Integração</h3>
+            <p>O sistema funciona quando as partes deixam de atuar isoladas. Integração é a dimensão que ativa todas as outras — o ponto onde cidade vira sistema.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== SLIDER VISUAL ======== -->
+    <section class="section-slider" id="slider">
+      <div class="section-inner">
+        <div class="section-header text-center" style="margin-bottom: 48px">
+          <div class="eyebrow eyebrow-light reveal" style="justify-content:center">Perspectivas</div>
+          <h2 class="reveal d2" style="color:white">Cidade como <em class="em-light">sistema vivo.</em></h2>
+        </div>
+
+        <div class="slider-wrapper">
+          <div class="slider-track" id="sliderTrack">
+
+            <div class="slide">
+              <div class="slide-img slide-img-1"></div>
+              <div class="slide-content">
+                <span class="slide-tag">Visão Sistêmica</span>
+                <h3>Cidade como sistema vivo</h3>
+                <p>Uma cidade organizada não é uma soma de projetos. É um conjunto de relações que se retroalimentam, criam sentido e direção.</p>
+              </div>
+            </div>
+
+            <div class="slide">
+              <div class="slide-img slide-img-2"></div>
+              <div class="slide-content">
+                <span class="slide-tag">Governança</span>
+                <h3>Governança integrada</h3>
+                <p>Decisões urbanas ganham força quando estão conectadas a território, pessoas e dados — não apenas a processos burocráticos.</p>
+              </div>
+            </div>
+
+            <div class="slide">
+              <div class="slide-img slide-img-3"></div>
+              <div class="slide-content">
+                <span class="slide-tag">Inovação</span>
+                <h3>Ambientes de inovação</h3>
+                <p>Inovação urbana não nasce de laboratórios isolados. Nasce de sistemas que conectam criatividade, política e vida cotidiana.</p>
+              </div>
+            </div>
+
+            <div class="slide">
+              <div class="slide-img slide-img-4"></div>
+              <div class="slide-content">
+                <span class="slide-tag">Escala Humana</span>
+                <h3>Pessoas no centro</h3>
+                <p>Toda decisão urbana que ignora a escala humana falha. LICURI CITY coloca o cidadão como ponto de partida e de chegada.</p>
+              </div>
+            </div>
+
+            <div class="slide">
+              <div class="slide-img slide-img-5"></div>
+              <div class="slide-content">
+                <span class="slide-tag">Mobilidade</span>
+                <h3>Fluxos urbanos conectados</h3>
+                <p>Mobilidade, informação e serviços formam a circulação do organismo urbano. Quando integrados, multiplicam o impacto de cada ação.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="slider-controls">
+            <button class="slider-btn" id="sliderPrev" aria-label="Anterior">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M15 18l-6-6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="slider-dots" id="sliderDots"></div>
+            <button class="slider-btn" id="sliderNext" aria-label="Próximo">
+              <svg viewBox="0 0 24 24" fill="none"><path d="M9 18l6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== APLICAÇÕES ======== -->
+    <section class="section section-light" id="aplicacoes">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <div class="eyebrow reveal" style="justify-content:center">Aplicações</div>
+          <h2 class="reveal d2">Onde LICURI CITY<br><em>pode ser aplicado</em></h2>
+          <p class="section-sub reveal d3">O modelo se adapta a diferentes contextos e escalas — do planejamento territorial ao programa de desenvolvimento urbano.</p>
+        </div>
+
+        <div class="apps-grid">
+          <div class="app-card reveal d1">
+            <div class="app-icon" style="--app-color: #5FC7B7">
+              <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="12" width="28" height="22" rx="3" stroke="currentColor" stroke-width="2"/><path d="M14 12V9a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v3" stroke="currentColor" stroke-width="2"/><path d="M20 18v6M17 21h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Governos</h3>
+            <p>Municípios e estados que precisam organizar sua comunicação, planejamento e articulação urbana em um modelo coerente.</p>
+          </div>
+
+          <div class="app-card reveal d2">
+            <div class="app-icon" style="--app-color: #AFC029">
+              <svg viewBox="0 0 40 40" fill="none"><path d="M8 32V18l12-8 12 8v14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><rect x="15" y="22" width="10" height="10" rx="1" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>Projetos Urbanos</h3>
+            <p>Projetos de requalificação, habitação e infraestrutura que buscam coerência entre dimensão técnica e humana.</p>
+          </div>
+
+          <div class="app-card reveal d3">
+            <div class="app-icon" style="--app-color: #F8770C">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="12" stroke="currentColor" stroke-width="2"/><path d="M20 12v8l5 3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Ambientes de Inovação</h3>
+            <p>Hubs, laboratórios e ecossistemas de inovação que atuam no cruzamento entre tecnologia, território e governança.</p>
+          </div>
+
+          <div class="app-card reveal d4">
+            <div class="app-icon" style="--app-color: #D92A00">
+              <svg viewBox="0 0 40 40" fill="none"><path d="M8 8h24v4l-8 8v12l-8-4V20L8 12V8z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
+            </div>
+            <h3>Planejamento Territorial</h3>
+            <p>Planos diretores, estratégias regionais e programas de ordenamento que precisam de uma lógica integradora.</p>
+          </div>
+
+          <div class="app-card reveal d5">
+            <div class="app-icon" style="--app-color: #5FC7B7">
+              <svg viewBox="0 0 40 40" fill="none"><rect x="6" y="10" width="28" height="20" rx="2" stroke="currentColor" stroke-width="2"/><path d="M6 16h28M12 10v4M20 10v4M28 10v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <h3>Comunicação Institucional</h3>
+            <p>Narrativas, identidades visuais e sistemas de comunicação que precisam expressar complexidade urbana com clareza.</p>
+          </div>
+
+          <div class="app-card reveal d1">
+            <div class="app-icon" style="--app-color: #AFC029">
+              <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="14" r="6" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="30" r="4" stroke="currentColor" stroke-width="2"/><circle cx="30" cy="30" r="4" stroke="currentColor" stroke-width="2"/><line x1="16" y1="18" x2="12" y2="27" stroke="currentColor" stroke-width="2"/><line x1="24" y1="18" x2="28" y2="27" stroke="currentColor" stroke-width="2"/><line x1="14" y1="30" x2="26" y2="30" stroke="currentColor" stroke-width="2"/></svg>
+            </div>
+            <h3>Programas de Desenvolvimento</h3>
+            <p>Iniciativas de desenvolvimento urbano que articulam múltiplos atores, escalas e objetivos em torno de uma lógica comum.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== ARTIGOS ======== -->
+    <section class="section section-light" id="artigos">
+      <div class="section-inner">
+        <div class="section-header">
+          <div class="eyebrow reveal">Reflexões</div>
+          <h2 class="reveal d2">Pensar cidade,<br><em>organizar sistemas.</em></h2>
+        </div>
+
+        <div class="articles-grid">
+          <article class="article-card reveal d1">
+            <div class="article-img article-img-1">
+              <span class="article-cat">GovTech</span>
+            </div>
+            <div class="article-body">
+              <h3>Como a Inovação está Transformando El Salvador</h3>
+              <p>Um olhar sobre como o pequeno país centro-americano virou referência em governo digital, identidade eletrônica e serviços públicos integrados.</p>
+              <a href="https://www.linkedin.com/pulse/como-inova%C3%A7%C3%A3o-est%C3%A1-transformando-el-salvador-how-felipe-carvalho-w8rcf/" target="_blank" rel="noopener" class="article-link">
+                Ler no LinkedIn
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="article-card reveal d2">
+            <div class="article-img article-img-2">
+              <span class="article-cat">Cooperação Internacional</span>
+            </div>
+            <div class="article-body">
+              <h3>Construção de uma Nova Ponte entre Cabo Verde e Brasil</h3>
+              <p>Como dois países de língua portuguesa podem articular experiências de governança, inovação urbana e desenvolvimento compartilhado.</p>
+              <a href="https://www.linkedin.com/pulse/constru%C3%A7%C3%A3o-de-uma-nova-ponte-entre-cabo-verde-e-brasil-carvalho-bhhhf/" target="_blank" rel="noopener" class="article-link">
+                Ler no LinkedIn
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="article-card reveal d3">
+            <div class="article-img article-img-3">
+              <span class="article-cat">Smart Cities</span>
+            </div>
+            <div class="article-body">
+              <h3>Nova Era das Cidades Inteligentes</h3>
+              <p>A próxima geração de cidades inteligentes vai além da tecnologia: é sobre governança, participação e sistemas que respondem às pessoas.</p>
+              <a href="https://www.linkedin.com/pulse/nova-era-das-cidades-inteligentes-new-smart-cities-felipe-carvalho-zaquf/" target="_blank" rel="noopener" class="article-link">
+                Ler no LinkedIn
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="article-card reveal d4">
+            <div class="article-img article-img-4">
+              <span class="article-cat">Smart Cities China</span>
+            </div>
+            <div class="article-body">
+              <h3>Future Science City Beijing: Como a China Colocou a Ciência no Centro do Desenvolvimento Urbano</h3>
+              <p>A história de como Pequim criou um ecossistema de inovação integrando pesquisa, indústria e urbanismo em uma única estratégia territorial.</p>
+              <a href="https://www.linkedin.com/pulse/smart-cities-china-como-colocou-ci%C3%AAncia-centro-do-future-carvalho-gdr8f/" target="_blank" rel="noopener" class="article-link">
+                Ler no LinkedIn
+                <svg viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== NEWSLETTER ======== -->
+    <section class="section section-newsletter" id="newsletter">
+      <div class="section-inner">
+        <div class="newsletter-inner">
+          <div class="newsletter-left reveal">
+            <div class="newsletter-badge">
+              <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" width="20" height="20"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><rect x="2" y="9" width="4" height="12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+              Newsletter no LinkedIn
+            </div>
+            <h2>Global<br><em>Smart Gov</em></h2>
+            <p class="newsletter-desc">Análises sobre governo digital, cidades inteligentes e inovação pública — publicadas quinzenalmente por Felipe Carvalho para uma audiência global de gestores, urbanistas e tomadores de decisão.</p>
+
+            <div class="newsletter-topics">
+              <span>Digital Government</span>
+              <span>GovTech</span>
+              <span>Smart City</span>
+              <span>Governo Digital</span>
+              <span>Transformação Digital</span>
+            </div>
+          </div>
+
+          <div class="newsletter-right reveal d2">
+            <div class="newsletter-card">
+              <div class="newsletter-card-header">
+                <div class="newsletter-avatar">
+                  <img src="assets/img/felipe_carvalho.png" alt="Felipe Carvalho" style="width:100%;height:100%;object-fit:cover;border-radius:50%;" />
+                </div>
+                <div class="newsletter-author">
+                  <strong>Felipe Carvalho</strong>
+                  <span>Urbanista &amp; Especialista em Gov Digital</span>
+                </div>
+              </div>
+
+              <div class="newsletter-stats">
+                <div class="newsletter-stat">
+                  <span class="stat-num">3.457</span>
+                  <span class="stat-label">assinantes</span>
+                </div>
+                <div class="newsletter-stat-div"></div>
+                <div class="newsletter-stat">
+                  <span class="stat-num">Quinzenal</span>
+                  <span class="stat-label">publicação</span>
+                </div>
+                <div class="newsletter-stat-div"></div>
+                <div class="newsletter-stat">
+                  <span class="stat-num">Global</span>
+                  <span class="stat-label">alcance</span>
+                </div>
+              </div>
+
+              <a href="https://www.linkedin.com/newsletters/global-smart-gov-6941409378189086720/" target="_blank" rel="noopener" class="btn-cta-white newsletter-cta">
+                Assinar gratuitamente
+                <svg viewBox="0 0 16 16" fill="none" width="16" height="16"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+
+              <p class="newsletter-note">Publicado no LinkedIn · Gratuito · Cancele quando quiser</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== PARCEIROS ======== -->
+    <section class="section" id="parceiros">
+      <div class="section-inner">
+        <div class="section-header text-center">
+          <div class="eyebrow reveal" style="justify-content:center">Rede</div>
+          <h2 class="reveal d2">Parceiros, projetos<br>e <em>conexões</em></h2>
+          <p class="section-sub reveal d3">Uma rede em construção que articula governos, academia, inovação e sociedade civil.</p>
+        </div>
+
+        <div class="partners-grid">
+          <div class="partner-logo reveal d1">
+            <div class="partner-mark" style="background: rgba(95,199,183,0.15); border-color: rgba(95,199,183,0.3)">
+              <svg viewBox="0 0 60 40" fill="none"><rect x="4" y="8" width="52" height="26" rx="3" stroke="#5FC7B7" stroke-width="2"/><path d="M14 21h10M14 27h16" stroke="#5FC7B7" stroke-width="1.5" stroke-linecap="round"/><circle cx="42" cy="21" r="7" stroke="#5FC7B7" stroke-width="2"/></svg>
+            </div>
+            <span>Governo Municipal</span>
+          </div>
+
+          <div class="partner-logo reveal d2">
+            <div class="partner-mark" style="background: rgba(175,192,41,0.12); border-color: rgba(175,192,41,0.3)">
+              <svg viewBox="0 0 60 40" fill="none"><path d="M30 6L8 16v6h44v-6L30 6z" stroke="#AFC029" stroke-width="2" stroke-linejoin="round"/><rect x="12" y="22" width="6" height="12" rx="1" stroke="#AFC029" stroke-width="1.5"/><rect x="22" y="22" width="6" height="12" rx="1" stroke="#AFC029" stroke-width="1.5"/><rect x="32" y="22" width="6" height="12" rx="1" stroke="#AFC029" stroke-width="1.5"/><rect x="42" y="22" width="6" height="12" rx="1" stroke="#AFC029" stroke-width="1.5"/><path d="M8 34h44" stroke="#AFC029" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <span>Laboratório Urbano</span>
+          </div>
+
+          <div class="partner-logo reveal d3">
+            <div class="partner-mark" style="background: rgba(248,119,12,0.1); border-color: rgba(248,119,12,0.25)">
+              <svg viewBox="0 0 60 40" fill="none"><circle cx="30" cy="20" r="14" stroke="#F8770C" stroke-width="2"/><path d="M30 6v4M30 30v4M16 20h-4M48 20h-4" stroke="#F8770C" stroke-width="2" stroke-linecap="round"/><circle cx="30" cy="20" r="5" fill="#F8770C" opacity="0.4"/></svg>
+            </div>
+            <span>Instituto Parceiro</span>
+          </div>
+
+          <div class="partner-logo reveal d4">
+            <div class="partner-mark" style="background: rgba(217,42,0,0.1); border-color: rgba(217,42,0,0.25)">
+              <svg viewBox="0 0 60 40" fill="none"><path d="M20 20h20M30 10v20" stroke="#D92A00" stroke-width="2" stroke-linecap="round"/><circle cx="20" cy="20" r="4" stroke="#D92A00" stroke-width="2"/><circle cx="40" cy="20" r="4" stroke="#D92A00" stroke-width="2"/><circle cx="30" cy="10" r="4" stroke="#D92A00" stroke-width="2"/><circle cx="30" cy="30" r="4" stroke="#D92A00" stroke-width="2"/></svg>
+            </div>
+            <span>Hub de Inovação</span>
+          </div>
+
+          <div class="partner-logo reveal d5">
+            <div class="partner-mark" style="background: rgba(95,199,183,0.15); border-color: rgba(95,199,183,0.3)">
+              <svg viewBox="0 0 60 40" fill="none"><path d="M30 6C18 6 8 14 8 24h44C52 14 42 6 30 6z" stroke="#5FC7B7" stroke-width="2"/><path d="M8 24h44M20 24V34M40 24V34" stroke="#5FC7B7" stroke-width="2" stroke-linecap="round"/></svg>
+            </div>
+            <span>Universidade</span>
+          </div>
+
+          <div class="partner-logo reveal d1">
+            <div class="partner-mark" style="background: rgba(175,192,41,0.12); border-color: rgba(175,192,41,0.3)">
+              <svg viewBox="0 0 60 40" fill="none"><path d="M10 30 Q 30 8 50 30" stroke="#AFC029" stroke-width="2" fill="none"/><path d="M14 30 Q 30 14 46 30" stroke="#AFC029" stroke-width="1.5" fill="rgba(175,192,41,0.15)"/><circle cx="30" cy="22" r="4" stroke="#AFC029" stroke-width="2"/></svg>
+            </div>
+            <span>Projeto Territorial</span>
+          </div>
+
+          <div class="partner-logo reveal d2">
+            <div class="partner-mark" style="background: rgba(248,119,12,0.1); border-color: rgba(248,119,12,0.25)">
+              <svg viewBox="0 0 60 40" fill="none"><rect x="8" y="12" width="14" height="16" rx="2" stroke="#F8770C" stroke-width="2"/><rect x="23" y="8" width="14" height="24" rx="2" stroke="#F8770C" stroke-width="2"/><rect x="38" y="14" width="14" height="18" rx="2" stroke="#F8770C" stroke-width="2"/></svg>
+            </div>
+            <span>Comunidade Criativa</span>
+          </div>
+
+          <div class="partner-logo reveal d3">
+            <div class="partner-mark" style="background: rgba(217,42,0,0.1); border-color: rgba(217,42,0,0.25)">
+              <svg viewBox="0 0 60 40" fill="none"><circle cx="18" cy="20" r="6" stroke="#D92A00" stroke-width="2"/><circle cx="42" cy="20" r="6" stroke="#D92A00" stroke-width="2"/><circle cx="30" cy="12" r="5" stroke="#D92A00" stroke-width="2"/><circle cx="30" cy="28" r="5" stroke="#D92A00" stroke-width="2"/><line x1="23" y1="20" x2="36" y2="20" stroke="#D92A00" stroke-width="2"/><line x1="30" y1="17" x2="30" y2="23" stroke="#D92A00" stroke-width="2"/></svg>
+            </div>
+            <span>Rede de Cidades</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======== CTA FINAL ======== -->
+    <section class="section-cta" id="contato">
+      <div class="section-inner text-center">
+        <div class="eyebrow eyebrow-white reveal" style="justify-content:center">Próximo passo</div>
+        <h2 class="reveal d2">Fragmentação não<br>organiza cidade.</h2>
+        <p class="section-sub-white reveal d3">
+          LICURI CITY propõe uma forma mais clara de conectar pessoas, fluxos, decisões, convivência e integração.
+        </p>
+        <div class="cta-actions reveal d4">
+          <a href="mailto:contato@licuricidade.com.br" class="btn-cta-white">Falar sobre aplicação</a>
+          <a href="#conceito" class="btn-cta-ghost">Conhecer o modelo</a>
+        </div>
+
+        <!-- Brand mark decorative -->
+        <div class="cta-brand-mark reveal d5">
+          <svg viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" width="120" height="120" opacity="0.15">
+            <path d="M 60 8 Q 8 8 8 60 Q 8 8 60 8 Z" fill="#DBDF6D"/>
+            <path d="M 60 8 Q 112 8 112 60 Q 112 8 60 8 Z" fill="#5FC7B7"/>
+            <path d="M 8 60 Q 8 112 60 112 Q 8 112 8 60 Z" fill="#AFC029"/>
+            <path d="M 112 60 Q 112 112 60 112 Q 112 112 112 60 Z" fill="#F8770C"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======== FOOTER ======== -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="footer-logo">
+          <img src="assets/logos/licuri-horizontal.svg" alt="Licuri City" height="36" />
+        </a>
+        <p class="footer-desc">Modelo de organização urbana baseado em pessoas, fluxos, decisões, convivência e integração.</p>
+      </div>
+
+      <div class="footer-nav">
+        <div class="footer-col">
+          <h4>Navegação</h4>
+          <a href="#inicio">Início</a>
+          <a href="#conceito">Conceito</a>
+          <a href="#dimensoes">Dimensões</a>
+          <a href="#aplicacoes">Aplicações</a>
+        </div>
+        <div class="footer-col">
+          <h4>Conteúdo</h4>
+          <a href="#artigos">Artigos</a>
+          <a href="#parceiros">Parceiros</a>
+          <a href="identidade.html">Identidade visual</a>
+          <a href="#contato">Contato</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contato</h4>
+          <a href="mailto:contato@licuricidade.com.br">contato@licuricidade.com.br</a>
+          <p class="footer-muted">Brasil</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 LICURI CITY. Todos os direitos reservados.</p>
+      <div class="footer-dims">
+        <span style="color:#5FC7B7">Pessoas</span>
+        <span style="color:#AFC029">Fluxos</span>
+        <span style="color:#F8770C">Decisões</span>
+        <span style="color:#D92A00">Convivência</span>
+        <span style="color:#DBDF6D">Integração</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
